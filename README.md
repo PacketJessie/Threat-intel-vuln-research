@@ -11,7 +11,6 @@ Written by Jessie.
 ### Threat intelligence and vulnerability research
 | Write-up | Focus |
 |---|---|
-| [DShield honeypot on AWS](linux-cloud-automation/dshield-honeypot-on-aws.md) | Collecting real scanning and attack traffic, reviewing logs and source reputation |
 | [CVE and CWE research](linux-cloud-automation/cve-and-cwe-research.md) | NVD status and backlog, reading CVE records, mapping flaws to weakness types |
 | [Network forensics: tracing a harassment email](network-analysis/network-forensics-email-harassment.md) | Attribution from packet captures with Wireshark and NetworkMiner |
 
