@@ -34,6 +34,11 @@ Written by Jessie.
 |---|---|
 | [Ansible automation](linux-cloud-automation/ansible-automation.md) | Playbooks, ansible-navigator, execution environments |
 
+### TryHackMe rooms
+| Write-up | Focus |
+|---|---|
+| [HTTP in Detail](tryhackme-rooms/http-in-detail.md) | URL structure, HTTP methods, status codes, headers, cookies |
+
 ## Skills and tools at a glance
 
 | Skill or tool | Where it shows up |
